@@ -53,7 +53,7 @@
   </Data>
   <WebUI>https://[IP]:[PORT:943]/admin</WebUI>
   <Banner>http://i.imgur.com/rDp4Joi.png</Banner>
-  <Icon>http://img12.deviantart.net/63a9/i/2013/010/6/5/openvpn_icon_by_archeinre-d5r1nls.png</Icon>
+  <Icon>https://raw.githubusercontent.com/macexx/docker-templates/master/images/openvpn-as-icon.png</Icon>
   <Beta>False</Beta>
   <Category>Network:Other</Category>
   <Changes>

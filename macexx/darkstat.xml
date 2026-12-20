@@ -57,7 +57,7 @@
   </Data>
   <WebUI>http://[IP]:[PORT:666]/</WebUI>
   <Banner></Banner>
-  <Icon>http://i.imgur.com/pa3eozo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/macexx/docker-templates/master/images/darkstat-icon.png</Icon>
   <Beta>False</Beta>
   <Category>Network:Management</Category>
   <Changes>

@@ -41,7 +41,7 @@ After the first run turn off the docker and modify your client config and mail.t
   </Data>
   <WebUI></WebUI>
   <Banner>http://i.imgur.com/KQ9migV.png</Banner>
-  <Icon>http://i.imgur.com/KQ9migV.png</Icon>
+  <Icon>https://raw.githubusercontent.com/macexx/docker-templates/master/images/ddclient-icon.png</Icon>
   <Beta>False</Beta>
   <Category>Network:DNS</Category>
   <Changes>
