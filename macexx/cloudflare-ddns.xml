@@ -46,7 +46,7 @@
   </Data>
   <WebUI></WebUI>
   <Banner>http://i.imgur.com/31od8sm.png</Banner>
-  <Icon>http://i.imgur.com/PKa3Sm2.png</Icon>
+  <Icon>https://raw.githubusercontent.com/macexx/docker-templates/master/images/cloudflare-ddns-icon.png</Icon>
   <Beta>False</Beta>
   <Category>Network:DNS</Category>
   <Changes>
